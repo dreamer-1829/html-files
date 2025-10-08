@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+ background:linear-gradient(to top,#FFCFCF,#D5D5ED);
+  display: flex;
+  justify-content: right;
+  align-items: right;
+  height: 100vh;
+  overflow: hidden;
+
+}
+.ex {
+  background: white;
+  padding: 30px;
+  width: 900px;
+  height: 95%;
+  border-radius: 8px;
+}
+.ex01{
+  margin-top: 250px;
+  margin-bottom: 50px
+}
+h2 {
+  font-size: xx-large;
+
+  text-align: 
+  margin-bottom: 20px;
+  color: orangered;
+}
+.ex label {
+  display: inline-block;
+  margin: 12px 0 4px;
+}
+.ex input {
+  width: 100%;
+  padding: 12px;
+  margin-right: 25px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+.ex button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  background-color: orangered;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+.ex button:hover {
+  opacity: 0.9;
+}
+@media screen and (max-width: 500px) {
+  .ex {
+    width: 95%;
+    padding: 20px;
+  }
+  .ex02{
+    margin-top: 100%;
+  }
+  .ex h2 {
+    font-size: 1.4rem;
+  }
+  .ex input,
+  .ex button {
+    padding: 14px;
+  }
+  body {
+    margin: 0px;
+}

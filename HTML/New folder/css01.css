@@ -1,0 +1,22 @@
+table {
+  border-collapse: collapse;
+  width: 50%;
+  background-color: grey;
+}
+table, td, th {
+  border: 1px solid black;
+  margin: auto ;
+  padding: 10px;
+}
+th {
+  height: 50px;
+}
+
+p{
+	margin-left: 60px;
+}
+h3,h2{
+	font-size: x-large;
+	color: #FFD700;
+	margin-left: 30px;
+}

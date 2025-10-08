@@ -1,0 +1,41 @@
+button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+button:hover {
+  background-color: #45a049;
+}
+h1{
+	text-align: center;
+}
+div{
+	text-align: center;
+}
+.box01{
+	background-color: red;
+	width: 190px;
+	height: 190px;
+	position:  relative;
+	right: 20px;
+	left: 60px;
+	top: 80px
+}
+.box02{
+	border: solid black;
+	width: 190px;
+	height: 190px;
+	position: absolute;
+	right: 40px;
+	left: 60px;
+}
+.box03{
+	background-color: blue;
+	width: 190px;
+	height: 190px;
+}
+}
